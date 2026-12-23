@@ -19453,32 +19453,8 @@
       "allTimeLow": 40,
       "allTimeLowDate": "2026-11-15",
       "allTimeHigh": 227,
-      "scansCount": 4328,
+      "scansCount": 4331,
       "history": [
-        {
-          "ts": "2026-12-20T19:13:46.597Z",
-          "price": 200,
-          "date": "2027-02-28",
-          "returnDate": "2027-03-06",
-          "airline": "Ryanair",
-          "tripDays": 6
-        },
-        {
-          "ts": "2026-12-20T23:14:46.053Z",
-          "price": 169,
-          "date": "2027-02-01",
-          "returnDate": "2027-02-06",
-          "airline": "Ryanair",
-          "tripDays": 5
-        },
-        {
-          "ts": "2026-12-20T23:14:46.053Z",
-          "price": 173,
-          "date": "2027-01-11",
-          "returnDate": "2027-02-06",
-          "airline": "Ryanair",
-          "tripDays": 26
-        },
         {
           "ts": "2026-12-20T23:14:46.053Z",
           "price": 200,
@@ -20254,11 +20230,35 @@
           "returnDate": "2027-03-06",
           "airline": "Ryanair",
           "tripDays": 6
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 142,
+          "date": "2027-01-25",
+          "returnDate": "2027-02-06",
+          "airline": "Ryanair",
+          "tripDays": 12
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 172,
+          "date": "2027-01-11",
+          "returnDate": "2027-02-06",
+          "airline": "Ryanair",
+          "tripDays": 26
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 199,
+          "date": "2027-02-28",
+          "returnDate": "2027-03-06",
+          "airline": "Ryanair",
+          "tripDays": 6
         }
       ],
       "avgPrice": 88,
       "medianPrice": 59,
-      "stdDev": 52.6
+      "stdDev": 52.2
     },
     "BTS→NCE": {
       "origin": "BTS",
@@ -21081,32 +21081,8 @@
       "allTimeLow": 34,
       "allTimeLowDate": "2027-01-15",
       "allTimeHigh": 101,
-      "scansCount": 3062,
+      "scansCount": 3065,
       "history": [
-        {
-          "ts": "2026-12-17T17:50:02.208Z",
-          "price": 51,
-          "date": "2027-01-17",
-          "returnDate": "2027-02-07",
-          "airline": "Ryanair",
-          "tripDays": 21
-        },
-        {
-          "ts": "2026-12-17T17:50:02.208Z",
-          "price": 58,
-          "date": "2027-01-15",
-          "returnDate": "2027-01-17",
-          "airline": "Ryanair",
-          "tripDays": 2
-        },
-        {
-          "ts": "2026-12-17T17:50:02.208Z",
-          "price": 62,
-          "date": "2027-02-24",
-          "returnDate": "2027-02-28",
-          "airline": "Ryanair",
-          "tripDays": 4
-        },
         {
           "ts": "2026-12-17T22:00:07.275Z",
           "price": 49,
@@ -21882,11 +21858,35 @@
           "returnDate": "2027-02-26",
           "airline": "Ryanair",
           "tripDays": 2
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 47,
+          "date": "2027-01-15",
+          "returnDate": "2027-01-31",
+          "airline": "Ryanair",
+          "tripDays": 16
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 51,
+          "date": "2027-01-24",
+          "returnDate": "2027-01-31",
+          "airline": "Ryanair",
+          "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 52,
+          "date": "2027-02-24",
+          "returnDate": "2027-02-26",
+          "airline": "Ryanair",
+          "tripDays": 2
         }
       ],
       "avgPrice": 51,
       "medianPrice": 51,
-      "stdDev": 4.4
+      "stdDev": 4.2
     },
     "KTW→BDS": {
       "origin": "KTW",
@@ -22709,32 +22709,8 @@
       "allTimeLow": 30,
       "allTimeLowDate": "2027-01-03",
       "allTimeHigh": 268,
-      "scansCount": 6388,
+      "scansCount": 6391,
       "history": [
-        {
-          "ts": "2026-12-22T03:14:32.431Z",
-          "price": 48,
-          "date": "2027-02-21",
-          "returnDate": "2027-03-07",
-          "airline": "W6",
-          "tripDays": 14
-        },
-        {
-          "ts": "2026-12-22T03:14:32.431Z",
-          "price": 49,
-          "date": "2027-01-13",
-          "returnDate": "2027-01-20",
-          "airline": "W6",
-          "tripDays": 7
-        },
-        {
-          "ts": "2026-12-22T03:14:32.431Z",
-          "price": 50,
-          "date": "2027-02-21",
-          "returnDate": "2027-02-24",
-          "airline": "W6",
-          "tripDays": 3
-        },
         {
           "ts": "2026-12-22T03:14:32.431Z",
           "price": 51,
@@ -23510,11 +23486,35 @@
           "returnDate": "2027-03-26",
           "airline": "Ryanair",
           "tripDays": 19
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 155,
+          "date": "2027-01-10",
+          "returnDate": "2027-01-15",
+          "airline": "Ryanair",
+          "tripDays": 5
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 188,
+          "date": "2027-01-31",
+          "returnDate": "2027-02-06",
+          "airline": "Ryanair",
+          "tripDays": 6
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 190,
+          "date": "2027-03-07",
+          "returnDate": "2027-03-26",
+          "airline": "Ryanair",
+          "tripDays": 19
         }
       ],
-      "avgPrice": 69,
-      "medianPrice": 57,
-      "stdDev": 40
+      "avgPrice": 73,
+      "medianPrice": 58,
+      "stdDev": 44
     },
     "KTW→CIY": {
       "origin": "KTW",
@@ -34339,32 +34339,8 @@
       "allTimeLow": 26,
       "allTimeLowDate": "2027-01-23",
       "allTimeHigh": 89,
-      "scansCount": 2772,
+      "scansCount": 2775,
       "history": [
-        {
-          "ts": "2026-12-19T04:14:25.736Z",
-          "price": 28,
-          "date": "2027-02-07",
-          "returnDate": "2027-02-12",
-          "airline": "W6",
-          "tripDays": 5
-        },
-        {
-          "ts": "2026-12-19T04:14:25.736Z",
-          "price": 30,
-          "date": "2027-01-24",
-          "returnDate": "2027-02-12",
-          "airline": "Ryanair",
-          "tripDays": 19
-        },
-        {
-          "ts": "2026-12-19T04:14:25.736Z",
-          "price": 31,
-          "date": "2027-02-20",
-          "returnDate": "2027-02-27",
-          "airline": "W6",
-          "tripDays": 7
-        },
         {
           "ts": "2026-12-19T04:14:25.736Z",
           "price": 33,
@@ -35140,6 +35116,30 @@
           "returnDate": "2027-01-29",
           "airline": "W6",
           "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 30,
+          "date": "2027-01-24",
+          "returnDate": "2027-02-27",
+          "airline": "Ryanair",
+          "tripDays": 34
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 36,
+          "date": "2027-01-11",
+          "returnDate": "2027-02-27",
+          "airline": "Ryanair",
+          "tripDays": 47
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 43,
+          "date": "2027-02-21",
+          "returnDate": "2027-02-27",
+          "airline": "Ryanair",
+          "tripDays": 6
         }
       ],
       "avgPrice": 35,
@@ -35153,24 +35153,8 @@
       "allTimeLow": 37,
       "allTimeLowDate": "2027-01-07",
       "allTimeHigh": 269,
-      "scansCount": 8102,
+      "scansCount": 8105,
       "history": [
-        {
-          "ts": "2026-12-22T03:14:32.431Z",
-          "price": 164,
-          "date": "2027-01-08",
-          "returnDate": "2027-01-18",
-          "airline": "Ryanair",
-          "tripDays": 10
-        },
-        {
-          "ts": "2026-12-22T03:14:32.431Z",
-          "price": 195,
-          "date": "2027-01-29",
-          "returnDate": "2027-02-17",
-          "airline": "Ryanair",
-          "tripDays": 19
-        },
         {
           "ts": "2026-12-22T03:14:32.431Z",
           "price": 222,
@@ -35954,11 +35938,27 @@
           "returnDate": "2027-03-05",
           "airline": "Ryanair",
           "tripDays": 27
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 164,
+          "date": "2027-01-09",
+          "returnDate": "2027-01-18",
+          "airline": "Ryanair",
+          "tripDays": 9
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 235,
+          "date": "2027-02-03",
+          "returnDate": "2027-03-05",
+          "airline": "Ryanair",
+          "tripDays": 30
         }
       ],
       "avgPrice": 74,
       "medianPrice": 56,
-      "stdDev": 53.6
+      "stdDev": 54.6
     },
     "KTW→NAP": {
       "origin": "KTW",
@@ -35967,32 +35967,8 @@
       "allTimeLow": 37,
       "allTimeLowDate": "2027-01-10",
       "allTimeHigh": 999,
-      "scansCount": 3721,
+      "scansCount": 3724,
       "history": [
-        {
-          "ts": "2026-12-22T11:09:47.359Z",
-          "price": 48,
-          "date": "2027-01-10",
-          "returnDate": "2027-01-21",
-          "airline": "W6",
-          "tripDays": 11
-        },
-        {
-          "ts": "2026-12-22T11:09:47.359Z",
-          "price": 49,
-          "date": "2027-01-24",
-          "returnDate": "2027-02-04",
-          "airline": "W6",
-          "tripDays": 11
-        },
-        {
-          "ts": "2026-12-22T11:09:47.359Z",
-          "price": 51,
-          "date": "2027-01-14",
-          "returnDate": "2027-01-21",
-          "airline": "W6",
-          "tripDays": 7
-        },
         {
           "ts": "2026-12-22T11:09:47.359Z",
           "price": 52,
@@ -36768,11 +36744,35 @@
           "returnDate": "2027-02-25",
           "airline": "Ryanair",
           "tripDays": 4
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 141,
+          "date": "2027-01-10",
+          "returnDate": "2027-01-15",
+          "airline": "Ryanair",
+          "tripDays": 5
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 168,
+          "date": "2027-01-31",
+          "returnDate": "2027-02-04",
+          "airline": "Ryanair",
+          "tripDays": 4
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 195,
+          "date": "2027-02-21",
+          "returnDate": "2027-02-25",
+          "airline": "Ryanair",
+          "tripDays": 4
         }
       ],
-      "avgPrice": 70,
-      "medianPrice": 57,
-      "stdDev": 38.3
+      "avgPrice": 73,
+      "medianPrice": 59,
+      "stdDev": 41.8
     },
     "VIE→LIN": {
       "origin": "VIE",
@@ -40751,32 +40751,8 @@
       "allTimeLow": 45,
       "allTimeLowDate": "2027-02-08",
       "allTimeHigh": 352,
-      "scansCount": 2880,
+      "scansCount": 2883,
       "history": [
-        {
-          "ts": "2026-12-19T04:14:25.736Z",
-          "price": 244,
-          "date": "2027-03-09",
-          "returnDate": "2027-03-26",
-          "airline": "Ryanair",
-          "tripDays": 17
-        },
-        {
-          "ts": "2026-12-19T10:40:52.880Z",
-          "price": 56,
-          "date": "2027-02-01",
-          "returnDate": "2027-02-08",
-          "airline": "W6",
-          "tripDays": 7
-        },
-        {
-          "ts": "2026-12-19T10:40:52.880Z",
-          "price": 65,
-          "date": "2027-03-01",
-          "returnDate": "2027-03-12",
-          "airline": "W6",
-          "tripDays": 11
-        },
         {
           "ts": "2026-12-19T10:40:52.880Z",
           "price": 74,
@@ -41552,11 +41528,35 @@
           "returnDate": "2027-01-16",
           "airline": "Ryanair",
           "tripDays": 5
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 221,
+          "date": "2027-02-01",
+          "returnDate": "2027-03-19",
+          "airline": "Ryanair",
+          "tripDays": 46
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 247,
+          "date": "2027-03-09",
+          "returnDate": "2027-03-19",
+          "airline": "Ryanair",
+          "tripDays": 10
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 265,
+          "date": "2027-01-11",
+          "returnDate": "2027-01-16",
+          "airline": "Ryanair",
+          "tripDays": 5
         }
       ],
-      "avgPrice": 147,
+      "avgPrice": 151,
       "medianPrice": 188,
-      "stdDev": 81.5
+      "stdDev": 81.7
     },
     "VIE→WAW": {
       "origin": "VIE",
@@ -44821,32 +44821,8 @@
       "allTimeLow": 38,
       "allTimeLowDate": "2027-01-11",
       "allTimeHigh": 264,
-      "scansCount": 2676,
+      "scansCount": 2679,
       "history": [
-        {
-          "ts": "2026-12-19T04:14:25.736Z",
-          "price": 59,
-          "date": "2027-02-07",
-          "returnDate": "2027-02-15",
-          "airline": "W6",
-          "tripDays": 8
-        },
-        {
-          "ts": "2026-12-19T04:14:25.736Z",
-          "price": 63,
-          "date": "2027-01-06",
-          "returnDate": "2027-01-18",
-          "airline": "W6",
-          "tripDays": 12
-        },
-        {
-          "ts": "2026-12-19T04:14:25.736Z",
-          "price": 212,
-          "date": "2027-02-22",
-          "returnDate": "2027-03-13",
-          "airline": "Ryanair",
-          "tripDays": 19
-        },
         {
           "ts": "2026-12-19T04:14:25.736Z",
           "price": 239,
@@ -45622,10 +45598,34 @@
           "returnDate": "2027-03-05",
           "airline": "Ryanair",
           "tripDays": 32
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 204,
+          "date": "2027-01-11",
+          "returnDate": "2027-01-18",
+          "airline": "Ryanair",
+          "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 235,
+          "date": "2027-02-22",
+          "returnDate": "2027-03-05",
+          "airline": "Ryanair",
+          "tripDays": 11
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 249,
+          "date": "2027-02-01",
+          "returnDate": "2027-03-05",
+          "airline": "Ryanair",
+          "tripDays": 32
         }
       ],
-      "avgPrice": 147,
-      "medianPrice": 209,
+      "avgPrice": 151,
+      "medianPrice": 213,
       "stdDev": 87.8
     },
     "OSR→WAW": {
@@ -46449,32 +46449,8 @@
       "allTimeLow": 38,
       "allTimeLowDate": "2027-01-09",
       "allTimeHigh": 443,
-      "scansCount": 2585,
+      "scansCount": 2588,
       "history": [
-        {
-          "ts": "2026-12-19T04:14:25.736Z",
-          "price": 52,
-          "date": "2027-02-23",
-          "returnDate": "2027-03-02",
-          "airline": "W6",
-          "tripDays": 7
-        },
-        {
-          "ts": "2026-12-19T04:14:25.736Z",
-          "price": 65,
-          "date": "2027-02-16",
-          "returnDate": "2027-03-02",
-          "airline": "W6",
-          "tripDays": 14
-        },
-        {
-          "ts": "2026-12-19T04:14:25.736Z",
-          "price": 73,
-          "date": "2027-01-09",
-          "returnDate": "2027-01-16",
-          "airline": "W6",
-          "tripDays": 7
-        },
         {
           "ts": "2026-12-19T04:14:25.736Z",
           "price": 267,
@@ -47250,11 +47226,35 @@
           "returnDate": "2027-03-22",
           "airline": "Ryanair",
           "tripDays": 44
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 268,
+          "date": "2027-01-11",
+          "returnDate": "2027-03-22",
+          "airline": "Ryanair",
+          "tripDays": 70
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 284,
+          "date": "2027-03-08",
+          "returnDate": "2027-03-22",
+          "airline": "Ryanair",
+          "tripDays": 14
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 293,
+          "date": "2027-02-06",
+          "returnDate": "2027-03-22",
+          "airline": "Ryanair",
+          "tripDays": 44
         }
       ],
-      "avgPrice": 174,
-      "medianPrice": 239,
-      "stdDev": 104.6
+      "avgPrice": 181,
+      "medianPrice": 248,
+      "stdDev": 104.3
     },
     "BTS→AGP": {
       "origin": "BTS",
@@ -47263,32 +47263,8 @@
       "allTimeLow": 29,
       "allTimeLowDate": "2027-01-10",
       "allTimeHigh": 129,
-      "scansCount": 2576,
+      "scansCount": 2579,
       "history": [
-        {
-          "ts": "2026-12-18T19:38:15.061Z",
-          "price": 50,
-          "date": "2027-01-09",
-          "returnDate": "2027-02-04",
-          "airline": "Ryanair",
-          "tripDays": 26
-        },
-        {
-          "ts": "2026-12-18T19:38:15.061Z",
-          "price": 56,
-          "date": "2027-02-24",
-          "returnDate": "2027-03-11",
-          "airline": "Ryanair",
-          "tripDays": 15
-        },
-        {
-          "ts": "2026-12-18T23:39:18.162Z",
-          "price": 38,
-          "date": "2027-01-10",
-          "returnDate": "2027-01-24",
-          "airline": "W6",
-          "tripDays": 14
-        },
         {
           "ts": "2026-12-18T23:39:18.162Z",
           "price": 46,
@@ -48064,6 +48040,30 @@
           "returnDate": "2027-03-22",
           "airline": "W6",
           "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 54,
+          "date": "2027-01-11",
+          "returnDate": "2027-02-03",
+          "airline": "Ryanair",
+          "tripDays": 23
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 59,
+          "date": "2027-02-08",
+          "returnDate": "2027-02-15",
+          "airline": "Ryanair",
+          "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 65,
+          "date": "2027-03-08",
+          "returnDate": "2027-03-11",
+          "airline": "Ryanair",
+          "tripDays": 3
         }
       ],
       "avgPrice": 53,
@@ -55403,32 +55403,8 @@
       "allTimeLow": 41,
       "allTimeLowDate": "2026-10-14",
       "allTimeHigh": 131,
-      "scansCount": 16019,
+      "scansCount": 16022,
       "history": [
-        {
-          "ts": "2026-12-22T03:14:32.431Z",
-          "price": 99,
-          "date": "2027-02-05",
-          "returnDate": "2027-02-14",
-          "airline": "VY",
-          "tripDays": 9
-        },
-        {
-          "ts": "2026-12-22T03:14:32.431Z",
-          "price": 100,
-          "date": "2027-01-04",
-          "returnDate": "2027-02-10",
-          "airline": "Ryanair",
-          "tripDays": 37
-        },
-        {
-          "ts": "2026-12-22T03:14:32.431Z",
-          "price": 102,
-          "date": "2027-02-12",
-          "returnDate": "2027-02-26",
-          "airline": "VY",
-          "tripDays": 14
-        },
         {
           "ts": "2026-12-22T03:14:32.431Z",
           "price": 105,
@@ -56204,11 +56180,35 @@
           "returnDate": "2027-01-15",
           "airline": "VY",
           "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 54,
+          "date": "2027-02-05",
+          "returnDate": "2027-02-10",
+          "airline": "Ryanair",
+          "tripDays": 5
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 55,
+          "date": "2027-02-22",
+          "returnDate": "2027-03-02",
+          "airline": "Ryanair",
+          "tripDays": 8
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 88,
+          "date": "2027-01-08",
+          "returnDate": "2027-02-10",
+          "airline": "Ryanair",
+          "tripDays": 33
         }
       ],
-      "avgPrice": 90,
-      "medianPrice": 93,
-      "stdDev": 16.4
+      "avgPrice": 89,
+      "medianPrice": 91,
+      "stdDev": 17
     },
     "PRG→OSL": {
       "origin": "PRG",
@@ -65171,32 +65171,8 @@
       "allTimeLow": 27,
       "allTimeLowDate": "2027-02-08",
       "allTimeHigh": 133,
-      "scansCount": 2584,
+      "scansCount": 2587,
       "history": [
-        {
-          "ts": "2026-12-18T19:38:15.061Z",
-          "price": 64,
-          "date": "2027-03-11",
-          "returnDate": "2027-03-18",
-          "airline": "Ryanair",
-          "tripDays": 7
-        },
-        {
-          "ts": "2026-12-18T23:39:18.162Z",
-          "price": 37,
-          "date": "2027-01-18",
-          "returnDate": "2027-02-01",
-          "airline": "W6",
-          "tripDays": 14
-        },
-        {
-          "ts": "2026-12-18T23:39:18.162Z",
-          "price": 41,
-          "date": "2027-01-11",
-          "returnDate": "2027-01-22",
-          "airline": "W6",
-          "tripDays": 11
-        },
         {
           "ts": "2026-12-18T23:39:18.162Z",
           "price": 43,
@@ -65972,11 +65948,35 @@
           "returnDate": "2027-03-21",
           "airline": "Ryanair",
           "tripDays": 8
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 45,
+          "date": "2027-01-08",
+          "returnDate": "2027-02-04",
+          "airline": "Ryanair",
+          "tripDays": 27
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 61,
+          "date": "2027-01-29",
+          "returnDate": "2027-02-04",
+          "airline": "Ryanair",
+          "tripDays": 6
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 65,
+          "date": "2027-03-05",
+          "returnDate": "2027-03-18",
+          "airline": "Ryanair",
+          "tripDays": 13
         }
       ],
-      "avgPrice": 52,
+      "avgPrice": 53,
       "medianPrice": 53,
-      "stdDev": 9.3
+      "stdDev": 9.2
     },
     "VIE→SOF": {
       "origin": "VIE",
@@ -69241,32 +69241,8 @@
       "allTimeLow": 45,
       "allTimeLowDate": "2026-09-01",
       "allTimeHigh": 198,
-      "scansCount": 3692,
+      "scansCount": 3695,
       "history": [
-        {
-          "ts": "2026-12-18T14:58:55.071Z",
-          "price": 114,
-          "date": "2027-01-15",
-          "returnDate": "2027-01-28",
-          "airline": "VY",
-          "tripDays": 13
-        },
-        {
-          "ts": "2026-12-18T19:38:15.061Z",
-          "price": 61,
-          "date": "2027-02-05",
-          "returnDate": "2027-02-14",
-          "airline": "VY",
-          "tripDays": 8
-        },
-        {
-          "ts": "2026-12-18T19:38:15.061Z",
-          "price": 62,
-          "date": "2027-01-22",
-          "returnDate": "2027-02-07",
-          "airline": "Ryanair",
-          "tripDays": 16
-        },
         {
           "ts": "2026-12-18T19:38:15.061Z",
           "price": 69,
@@ -70042,11 +70018,35 @@
           "returnDate": "2027-02-01",
           "airline": "VY",
           "tripDays": 9
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 62,
+          "date": "2027-02-05",
+          "returnDate": "2027-02-21",
+          "airline": "Ryanair",
+          "tripDays": 16
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 71,
+          "date": "2027-01-14",
+          "returnDate": "2027-02-21",
+          "airline": "Ryanair",
+          "tripDays": 38
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 72,
+          "date": "2027-02-26",
+          "returnDate": "2027-02-28",
+          "airline": "Ryanair",
+          "tripDays": 2
         }
       ],
       "avgPrice": 75,
       "medianPrice": 71,
-      "stdDev": 16.3
+      "stdDev": 15.8
     },
     "KTW→HER": {
       "origin": "KTW",
@@ -71683,32 +71683,8 @@
       "allTimeLow": 30,
       "allTimeLowDate": "2026-10-05",
       "allTimeHigh": 678,
-      "scansCount": 1785,
+      "scansCount": 1788,
       "history": [
-        {
-          "ts": "2026-12-15T13:23:35.633Z",
-          "price": 36,
-          "date": "2027-02-12",
-          "returnDate": "2027-02-20",
-          "airline": "Ryanair",
-          "tripDays": 8
-        },
-        {
-          "ts": "2026-12-15T13:23:35.633Z",
-          "price": 37,
-          "date": "2027-02-27",
-          "returnDate": "2027-02-28",
-          "airline": "Ryanair",
-          "tripDays": 1
-        },
-        {
-          "ts": "2026-12-15T13:23:35.633Z",
-          "price": 45,
-          "date": "2027-01-01",
-          "returnDate": "2027-02-20",
-          "airline": "Ryanair",
-          "tripDays": 50
-        },
         {
           "ts": "2026-12-16T07:02:58.368Z",
           "price": 37,
@@ -72484,11 +72460,35 @@
           "returnDate": "2027-03-28",
           "airline": "OS",
           "tripDays": 5
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 30,
+          "date": "2027-01-10",
+          "returnDate": "2027-02-14",
+          "airline": "Ryanair",
+          "tripDays": 35
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 32,
+          "date": "2027-02-13",
+          "returnDate": "2027-02-20",
+          "airline": "Ryanair",
+          "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 38,
+          "date": "2027-02-27",
+          "returnDate": "2027-03-07",
+          "airline": "Ryanair",
+          "tripDays": 8
         }
       ],
-      "avgPrice": 45,
+      "avgPrice": 44,
       "medianPrice": 38,
-      "stdDev": 21.8
+      "stdDev": 21.9
     },
     "PRG→CTA": {
       "origin": "PRG",
@@ -72497,32 +72497,8 @@
       "allTimeLow": 34,
       "allTimeLowDate": "2026-12-05",
       "allTimeHigh": 186,
-      "scansCount": 5625,
+      "scansCount": 5628,
       "history": [
-        {
-          "ts": "2026-12-21T04:34:25.783Z",
-          "price": 76,
-          "date": "2027-01-05",
-          "returnDate": "2027-01-12",
-          "airline": "W4",
-          "tripDays": 7
-        },
-        {
-          "ts": "2026-12-21T04:34:25.783Z",
-          "price": 77,
-          "date": "2027-01-05",
-          "returnDate": "2027-01-19",
-          "airline": "W4",
-          "tripDays": 14
-        },
-        {
-          "ts": "2026-12-21T04:34:25.783Z",
-          "price": 79,
-          "date": "2027-01-05",
-          "returnDate": "2027-01-16",
-          "airline": "W4",
-          "tripDays": 11
-        },
         {
           "ts": "2026-12-21T12:48:30.152Z",
           "price": 50,
@@ -73298,11 +73274,35 @@
           "returnDate": "2027-03-23",
           "airline": "W4",
           "tripDays": 10
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 49,
+          "date": "2027-01-04",
+          "returnDate": "2027-02-21",
+          "airline": "Ryanair",
+          "tripDays": 48
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 58,
+          "date": "2027-02-04",
+          "returnDate": "2027-02-21",
+          "airline": "Ryanair",
+          "tripDays": 17
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 74,
+          "date": "2027-02-27",
+          "returnDate": "2027-03-23",
+          "airline": "Ryanair",
+          "tripDays": 24
         }
       ],
       "avgPrice": 63,
       "medianPrice": 60,
-      "stdDev": 9.8
+      "stdDev": 9.7
     },
     "VIE→ZAD": {
       "origin": "VIE",
@@ -75753,32 +75753,8 @@
       "allTimeLow": 38,
       "allTimeLowDate": "2026-10-13",
       "allTimeHigh": 164,
-      "scansCount": 3048,
+      "scansCount": 3051,
       "history": [
-        {
-          "ts": "2026-12-19T15:49:45.650Z",
-          "price": 76,
-          "date": "2027-02-09",
-          "returnDate": "2027-03-02",
-          "airline": "Ryanair",
-          "tripDays": 21
-        },
-        {
-          "ts": "2026-12-19T15:49:45.650Z",
-          "price": 124,
-          "date": "2027-01-15",
-          "returnDate": "2027-01-23",
-          "airline": "GQ",
-          "tripDays": 8
-        },
-        {
-          "ts": "2026-12-19T15:49:45.650Z",
-          "price": 127,
-          "date": "2027-03-13",
-          "returnDate": "2027-03-17",
-          "airline": "OS",
-          "tripDays": 4
-        },
         {
           "ts": "2026-12-19T15:49:45.650Z",
           "price": 141,
@@ -76554,11 +76530,35 @@
           "returnDate": "2027-03-09",
           "airline": "A3, OS",
           "tripDays": 8
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 48,
+          "date": "2027-01-16",
+          "returnDate": "2027-01-23",
+          "airline": "Ryanair",
+          "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 67,
+          "date": "2027-02-09",
+          "returnDate": "2027-02-16",
+          "airline": "Ryanair",
+          "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 68,
+          "date": "2027-02-23",
+          "returnDate": "2027-03-02",
+          "airline": "Ryanair",
+          "tripDays": 7
         }
       ],
-      "avgPrice": 106,
+      "avgPrice": 104,
       "medianPrice": 124,
-      "stdDev": 35.6
+      "stdDev": 36.2
     },
     "PRG→CDG": {
       "origin": "PRG",
@@ -82265,32 +82265,8 @@
       "allTimeLow": 39,
       "allTimeLowDate": "2026-09-29",
       "allTimeHigh": 239,
-      "scansCount": 2605,
+      "scansCount": 2608,
       "history": [
-        {
-          "ts": "2026-12-18T14:58:55.071Z",
-          "price": 74,
-          "date": "2027-02-19",
-          "returnDate": "2027-02-20",
-          "airline": "Ryanair",
-          "tripDays": 1
-        },
-        {
-          "ts": "2026-12-18T14:58:55.071Z",
-          "price": 101,
-          "date": "2027-02-12",
-          "returnDate": "2027-02-21",
-          "airline": "U2",
-          "tripDays": 9
-        },
-        {
-          "ts": "2026-12-18T14:58:55.071Z",
-          "price": 103,
-          "date": "2027-02-19",
-          "returnDate": "2027-02-28",
-          "airline": "U2",
-          "tripDays": 9
-        },
         {
           "ts": "2026-12-18T14:58:55.071Z",
           "price": 109,
@@ -83066,11 +83042,35 @@
           "returnDate": "2027-03-07",
           "airline": "Ryanair",
           "tripDays": 9
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 62,
+          "date": "2027-02-13",
+          "returnDate": "2027-03-01",
+          "airline": "Ryanair",
+          "tripDays": 16
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 84,
+          "date": "2027-01-18",
+          "returnDate": "2027-01-24",
+          "airline": "Ryanair",
+          "tripDays": 6
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 91,
+          "date": "2027-02-26",
+          "returnDate": "2027-03-01",
+          "airline": "Ryanair",
+          "tripDays": 3
         }
       ],
       "avgPrice": 81,
       "medianPrice": 74,
-      "stdDev": 21.1
+      "stdDev": 21
     },
     "VIE→TIA": {
       "origin": "VIE",
@@ -87409,32 +87409,8 @@
       "allTimeLow": 30,
       "allTimeLowDate": "2026-09-22",
       "allTimeHigh": 314,
-      "scansCount": 4234,
+      "scansCount": 4237,
       "history": [
-        {
-          "ts": "2026-12-19T22:56:24.819Z",
-          "price": 110,
-          "date": "2027-02-16",
-          "returnDate": "2027-02-28",
-          "airline": "OS",
-          "tripDays": 12
-        },
-        {
-          "ts": "2026-12-19T22:56:24.819Z",
-          "price": 111,
-          "date": "2027-02-15",
-          "returnDate": "2027-03-01",
-          "airline": "OS",
-          "tripDays": 14
-        },
-        {
-          "ts": "2026-12-19T22:56:24.819Z",
-          "price": 113,
-          "date": "2027-01-26",
-          "returnDate": "2027-02-02",
-          "airline": "OS",
-          "tripDays": 7
-        },
         {
           "ts": "2026-12-19T22:56:24.819Z",
           "price": 127,
@@ -88210,11 +88186,35 @@
           "returnDate": "2027-01-06",
           "airline": "OS",
           "tripDays": 6
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 31,
+          "date": "2027-01-23",
+          "returnDate": "2027-01-31",
+          "airline": "Ryanair",
+          "tripDays": 8
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 41,
+          "date": "2027-01-16",
+          "returnDate": "2027-01-23",
+          "airline": "Ryanair",
+          "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 44,
+          "date": "2027-02-25",
+          "returnDate": "2027-02-27",
+          "airline": "Ryanair",
+          "tripDays": 2
         }
       ],
-      "avgPrice": 84,
-      "medianPrice": 109,
-      "stdDev": 37.1
+      "avgPrice": 82,
+      "medianPrice": 98,
+      "stdDev": 37.6
     },
     "PRG→BIO": {
       "origin": "PRG",
@@ -93921,32 +93921,8 @@
       "allTimeLow": 57,
       "allTimeLowDate": "2026-11-20",
       "allTimeHigh": 230,
-      "scansCount": 2598,
+      "scansCount": 2601,
       "history": [
-        {
-          "ts": "2026-12-17T22:00:07.275Z",
-          "price": 172,
-          "date": "2027-01-05",
-          "returnDate": "2027-01-14",
-          "airline": "QS",
-          "tripDays": 9
-        },
-        {
-          "ts": "2026-12-17T22:00:07.275Z",
-          "price": 173,
-          "date": "2027-03-03",
-          "returnDate": "2027-03-09",
-          "airline": "QS",
-          "tripDays": 6
-        },
-        {
-          "ts": "2026-12-18T01:28:40.570Z",
-          "price": 93,
-          "date": "2027-01-25",
-          "returnDate": "2027-02-15",
-          "airline": "Ryanair",
-          "tripDays": 21
-        },
         {
           "ts": "2026-12-18T01:28:40.570Z",
           "price": 96,
@@ -94722,11 +94698,35 @@
           "returnDate": "2027-03-02",
           "airline": "QS",
           "tripDays": 8
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 85,
+          "date": "2027-01-25",
+          "returnDate": "2027-02-09",
+          "airline": "Ryanair",
+          "tripDays": 15
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 90,
+          "date": "2027-01-01",
+          "returnDate": "2027-02-09",
+          "airline": "Ryanair",
+          "tripDays": 39
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 122,
+          "date": "2027-03-16",
+          "returnDate": "2027-03-26",
+          "airline": "Ryanair",
+          "tripDays": 10
         }
       ],
-      "avgPrice": 124,
+      "avgPrice": 123,
       "medianPrice": 118,
-      "stdDev": 34.5
+      "stdDev": 34
     },
     "VIE→MAD": {
       "origin": "VIE",
@@ -101247,24 +101247,8 @@
       "allTimeLow": 38,
       "allTimeLowDate": "2026-11-21",
       "allTimeHigh": 289,
-      "scansCount": 2635,
+      "scansCount": 2638,
       "history": [
-        {
-          "ts": "2026-12-18T14:58:55.071Z",
-          "price": 57,
-          "date": "2027-03-01",
-          "returnDate": "2027-03-08",
-          "airline": "Ryanair",
-          "tripDays": 7
-        },
-        {
-          "ts": "2026-12-18T14:58:55.071Z",
-          "price": 110,
-          "date": "2026-12-24",
-          "returnDate": "2027-01-01",
-          "airline": "EI",
-          "tripDays": 8
-        },
         {
           "ts": "2026-12-18T19:38:15.061Z",
           "price": 46,
@@ -102048,11 +102032,27 @@
           "returnDate": "2027-01-01",
           "airline": "EI",
           "tripDays": 9
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 41,
+          "date": "2027-01-31",
+          "returnDate": "2027-02-01",
+          "airline": "Ryanair",
+          "tripDays": 1
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 64,
+          "date": "2026-12-24",
+          "returnDate": "2027-02-01",
+          "airline": "Ryanair",
+          "tripDays": 39
         }
       ],
       "avgPrice": 82,
-      "medianPrice": 65,
-      "stdDev": 37.1
+      "medianPrice": 64,
+      "stdDev": 37.2
     },
     "PRG→LCA": {
       "origin": "PRG",
@@ -127303,32 +127303,8 @@
       "allTimeLow": 41,
       "allTimeLowDate": "2027-01-14",
       "allTimeHigh": 525,
-      "scansCount": 1776,
+      "scansCount": 1779,
       "history": [
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 52,
-          "date": "2027-01-09",
-          "returnDate": "2027-02-11",
-          "airline": "Ryanair",
-          "tripDays": 33
-        },
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 57,
-          "date": "2027-02-25",
-          "returnDate": "2027-03-01",
-          "airline": "Ryanair",
-          "tripDays": 4
-        },
-        {
-          "ts": "2026-12-14T01:47:47.989Z",
-          "price": 48,
-          "date": "2027-01-14",
-          "returnDate": "2027-02-11",
-          "airline": "Ryanair",
-          "tripDays": 28
-        },
         {
           "ts": "2026-12-14T01:47:47.989Z",
           "price": 52,
@@ -128104,6 +128080,30 @@
           "returnDate": "2027-03-22",
           "airline": "Ryanair",
           "tripDays": 25
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 53,
+          "date": "2027-01-14",
+          "returnDate": "2027-01-30",
+          "airline": "Ryanair",
+          "tripDays": 16
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 57,
+          "date": "2027-01-23",
+          "returnDate": "2027-01-30",
+          "airline": "Ryanair",
+          "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 60,
+          "date": "2027-02-25",
+          "returnDate": "2027-03-22",
+          "airline": "Ryanair",
+          "tripDays": 25
         }
       ],
       "avgPrice": 55,
@@ -128439,32 +128439,8 @@
       "allTimeLow": 39,
       "allTimeLowDate": "2026-11-18",
       "allTimeHigh": 367,
-      "scansCount": 2583,
+      "scansCount": 2586,
       "history": [
-        {
-          "ts": "2026-12-18T08:00:29.282Z",
-          "price": 48,
-          "date": "2027-01-11",
-          "returnDate": "2027-02-02",
-          "airline": "Ryanair",
-          "tripDays": 22
-        },
-        {
-          "ts": "2026-12-18T08:00:29.282Z",
-          "price": 56,
-          "date": "2027-02-05",
-          "returnDate": "2027-02-11",
-          "airline": "Ryanair",
-          "tripDays": 6
-        },
-        {
-          "ts": "2026-12-18T08:00:29.282Z",
-          "price": 57,
-          "date": "2027-02-24",
-          "returnDate": "2027-03-16",
-          "airline": "Ryanair",
-          "tripDays": 20
-        },
         {
           "ts": "2026-12-18T08:00:29.282Z",
           "price": 146,
@@ -129240,11 +129216,35 @@
           "returnDate": "2027-01-17",
           "airline": "OS",
           "tripDays": 10
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 53,
+          "date": "2027-02-24",
+          "returnDate": "2027-03-16",
+          "airline": "Ryanair",
+          "tripDays": 20
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 56,
+          "date": "2027-02-18",
+          "returnDate": "2027-03-16",
+          "airline": "Ryanair",
+          "tripDays": 26
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 61,
+          "date": "2027-01-11",
+          "returnDate": "2027-03-16",
+          "airline": "Ryanair",
+          "tripDays": 64
         }
       ],
       "avgPrice": 102,
       "medianPrice": 60,
-      "stdDev": 61.4
+      "stdDev": 61.3
     },
     "BTS→HER": {
       "origin": "BTS",
@@ -185085,32 +185085,8 @@
       "allTimeLow": 34,
       "allTimeLowDate": "2026-10-14",
       "allTimeHigh": 366,
-      "scansCount": 3146,
+      "scansCount": 3149,
       "history": [
-        {
-          "ts": "2026-12-12T05:25:21.849Z",
-          "price": 45,
-          "date": "2026-12-17",
-          "returnDate": "2027-01-11",
-          "airline": "Ryanair",
-          "tripDays": 25
-        },
-        {
-          "ts": "2026-12-12T05:25:21.849Z",
-          "price": 53,
-          "date": "2027-01-15",
-          "returnDate": "2027-01-22",
-          "airline": "Ryanair",
-          "tripDays": 7
-        },
-        {
-          "ts": "2026-12-12T05:25:21.849Z",
-          "price": 61,
-          "date": "2027-02-28",
-          "returnDate": "2027-03-21",
-          "airline": "Ryanair",
-          "tripDays": 21
-        },
         {
           "ts": "2026-12-12T21:50:01.651Z",
           "price": 46,
@@ -185886,11 +185862,35 @@
           "returnDate": "2027-01-29",
           "airline": "Ryanair",
           "tripDays": 11
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 42,
+          "date": "2027-02-14",
+          "returnDate": "2027-03-07",
+          "airline": "Ryanair",
+          "tripDays": 21
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 48,
+          "date": "2027-02-28",
+          "returnDate": "2027-03-07",
+          "airline": "Ryanair",
+          "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 67,
+          "date": "2027-01-18",
+          "returnDate": "2027-01-29",
+          "airline": "Ryanair",
+          "tripDays": 11
         }
       ],
-      "avgPrice": 57,
+      "avgPrice": 56,
       "medianPrice": 58,
-      "stdDev": 8.5
+      "stdDev": 8.6
     },
     "PRG→FRA": {
       "origin": "PRG",
@@ -187527,32 +187527,8 @@
       "allTimeLow": 33,
       "allTimeLowDate": "2026-12-06",
       "allTimeHigh": 128,
-      "scansCount": 2293,
+      "scansCount": 2296,
       "history": [
-        {
-          "ts": "2026-12-18T08:00:29.282Z",
-          "price": 66,
-          "date": "2027-01-12",
-          "returnDate": "2027-01-23",
-          "airline": "W6",
-          "tripDays": 11
-        },
-        {
-          "ts": "2026-12-18T08:00:29.282Z",
-          "price": 70,
-          "date": "2027-03-09",
-          "returnDate": "2027-03-23",
-          "airline": "W6",
-          "tripDays": 14
-        },
-        {
-          "ts": "2026-12-18T14:58:55.071Z",
-          "price": 50,
-          "date": "2027-01-10",
-          "returnDate": "2027-02-24",
-          "airline": "Ryanair",
-          "tripDays": 45
-        },
         {
           "ts": "2026-12-18T14:58:55.071Z",
           "price": 53,
@@ -188328,6 +188304,30 @@
           "returnDate": "2027-01-26",
           "airline": "W6",
           "tripDays": 14
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 50,
+          "date": "2027-01-10",
+          "returnDate": "2027-01-17",
+          "airline": "Ryanair",
+          "tripDays": 8
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 66,
+          "date": "2027-03-07",
+          "returnDate": "2027-03-17",
+          "airline": "Ryanair",
+          "tripDays": 10
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 75,
+          "date": "2027-02-03",
+          "returnDate": "2027-03-17",
+          "airline": "Ryanair",
+          "tripDays": 42
         }
       ],
       "avgPrice": 62,
@@ -218813,24 +218813,8 @@
       "allTimeLow": 41,
       "allTimeLowDate": "2026-11-29",
       "allTimeHigh": 131,
-      "scansCount": 1321,
+      "scansCount": 1323,
       "history": [
-        {
-          "ts": "2026-12-12T05:25:21.849Z",
-          "price": 84,
-          "date": "2027-03-11",
-          "returnDate": "2027-03-12",
-          "airline": "Ryanair",
-          "tripDays": 1
-        },
-        {
-          "ts": "2026-12-12T21:50:01.651Z",
-          "price": 58,
-          "date": "2027-01-17",
-          "returnDate": "2027-02-05",
-          "airline": "Ryanair",
-          "tripDays": 19
-        },
         {
           "ts": "2026-12-12T21:50:01.651Z",
           "price": 68,
@@ -219614,11 +219598,27 @@
           "returnDate": "2027-03-23",
           "airline": "Ryanair",
           "tripDays": 12
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 61,
+          "date": "2027-01-22",
+          "returnDate": "2027-02-05",
+          "airline": "Ryanair",
+          "tripDays": 14
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 68,
+          "date": "2027-03-11",
+          "returnDate": "2027-03-23",
+          "airline": "Ryanair",
+          "tripDays": 12
         }
       ],
       "avgPrice": 66,
       "medianPrice": 65,
-      "stdDev": 7.1
+      "stdDev": 6.8
     },
     "PED→AGP": {
       "origin": "PED",
@@ -219627,32 +219627,8 @@
       "allTimeLow": 34,
       "allTimeLowDate": "2026-09-14",
       "allTimeHigh": 114,
-      "scansCount": 1317,
+      "scansCount": 1320,
       "history": [
-        {
-          "ts": "2026-12-12T21:50:01.651Z",
-          "price": 107,
-          "date": "2027-03-12",
-          "returnDate": "2027-03-19",
-          "airline": "Ryanair",
-          "tripDays": 7
-        },
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 43,
-          "date": "2027-01-01",
-          "returnDate": "2027-01-31",
-          "airline": "Ryanair",
-          "tripDays": 30
-        },
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 56,
-          "date": "2027-01-17",
-          "returnDate": "2027-01-31",
-          "airline": "Ryanair",
-          "tripDays": 14
-        },
         {
           "ts": "2026-12-13T09:35:15.562Z",
           "price": 108,
@@ -220428,11 +220404,35 @@
           "returnDate": "2027-03-07",
           "airline": "Ryanair",
           "tripDays": 2
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 55,
+          "date": "2027-01-08",
+          "returnDate": "2027-01-31",
+          "airline": "Ryanair",
+          "tripDays": 23
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 76,
+          "date": "2027-01-22",
+          "returnDate": "2027-01-31",
+          "airline": "Ryanair",
+          "tripDays": 9
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 110,
+          "date": "2027-03-05",
+          "returnDate": "2027-03-07",
+          "airline": "Ryanair",
+          "tripDays": 2
         }
       ],
       "avgPrice": 75,
-      "medianPrice": 64,
-      "stdDev": 23.9
+      "medianPrice": 65,
+      "stdDev": 23.8
     },
     "BRQ→BGY": {
       "origin": "BRQ",
@@ -221255,32 +221255,8 @@
       "allTimeLow": 35,
       "allTimeLowDate": "2026-11-27",
       "allTimeHigh": 117,
-      "scansCount": 1313,
+      "scansCount": 1316,
       "history": [
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 82,
-          "date": "2027-02-26",
-          "returnDate": "2027-03-22",
-          "airline": "Ryanair",
-          "tripDays": 24
-        },
-        {
-          "ts": "2026-12-14T01:47:47.989Z",
-          "price": 49,
-          "date": "2027-01-01",
-          "returnDate": "2027-02-22",
-          "airline": "Ryanair",
-          "tripDays": 52
-        },
-        {
-          "ts": "2026-12-14T01:47:47.989Z",
-          "price": 59,
-          "date": "2027-01-18",
-          "returnDate": "2027-02-22",
-          "airline": "Ryanair",
-          "tripDays": 35
-        },
         {
           "ts": "2026-12-14T01:47:47.989Z",
           "price": 82,
@@ -222056,11 +222032,35 @@
           "returnDate": "2027-03-22",
           "airline": "Ryanair",
           "tripDays": 24
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 45,
+          "date": "2027-01-01",
+          "returnDate": "2027-02-22",
+          "airline": "Ryanair",
+          "tripDays": 52
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 61,
+          "date": "2027-01-25",
+          "returnDate": "2027-02-22",
+          "airline": "Ryanair",
+          "tripDays": 28
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 81,
+          "date": "2027-02-26",
+          "returnDate": "2027-03-22",
+          "airline": "Ryanair",
+          "tripDays": 24
         }
       ],
       "avgPrice": 62,
       "medianPrice": 55,
-      "stdDev": 14.8
+      "stdDev": 14.9
     },
     "BRQ→STN": {
       "origin": "BRQ",
@@ -222069,24 +222069,8 @@
       "allTimeLow": 29,
       "allTimeLowDate": "2026-10-14",
       "allTimeHigh": 55,
-      "scansCount": 1304,
+      "scansCount": 1307,
       "history": [
-        {
-          "ts": "2026-12-07T13:09:40.839Z",
-          "price": 37,
-          "date": "2027-01-18",
-          "returnDate": "2027-01-25",
-          "airline": "Ryanair",
-          "tripDays": 7
-        },
-        {
-          "ts": "2026-12-07T13:09:40.839Z",
-          "price": 43,
-          "date": "2027-02-13",
-          "returnDate": "2027-02-19",
-          "airline": "Ryanair",
-          "tripDays": 6
-        },
         {
           "ts": "2026-12-08T03:36:05.723Z",
           "price": 36,
@@ -222870,6 +222854,22 @@
           "returnDate": "2027-03-05",
           "airline": "Ryanair",
           "tripDays": 6
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 32,
+          "date": "2027-01-16",
+          "returnDate": "2027-01-18",
+          "airline": "Ryanair",
+          "tripDays": 2
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 40,
+          "date": "2027-02-27",
+          "returnDate": "2027-03-05",
+          "airline": "Ryanair",
+          "tripDays": 6
         }
       ],
       "avgPrice": 35,
@@ -222883,32 +222883,8 @@
       "allTimeLow": 29,
       "allTimeLowDate": "2026-09-22",
       "allTimeHigh": 111,
-      "scansCount": 1320,
+      "scansCount": 1323,
       "history": [
-        {
-          "ts": "2026-12-12T05:25:21.849Z",
-          "price": 53,
-          "date": "2027-02-15",
-          "returnDate": "2027-02-22",
-          "airline": "Ryanair",
-          "tripDays": 7
-        },
-        {
-          "ts": "2026-12-12T21:50:01.651Z",
-          "price": 45,
-          "date": "2026-12-21",
-          "returnDate": "2027-01-11",
-          "airline": "Ryanair",
-          "tripDays": 21
-        },
-        {
-          "ts": "2026-12-12T21:50:01.651Z",
-          "price": 52,
-          "date": "2027-02-15",
-          "returnDate": "2027-02-22",
-          "airline": "Ryanair",
-          "tripDays": 7
-        },
         {
           "ts": "2026-12-13T09:35:15.562Z",
           "price": 45,
@@ -223684,11 +223660,35 @@
           "returnDate": "2027-02-22",
           "airline": "Ryanair",
           "tripDays": 42
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 34,
+          "date": "2027-02-08",
+          "returnDate": "2027-02-22",
+          "airline": "Ryanair",
+          "tripDays": 14
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 55,
+          "date": "2027-03-13",
+          "returnDate": "2027-03-22",
+          "airline": "Ryanair",
+          "tripDays": 9
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 56,
+          "date": "2027-01-11",
+          "returnDate": "2027-02-22",
+          "airline": "Ryanair",
+          "tripDays": 42
         }
       ],
       "avgPrice": 47,
       "medianPrice": 50,
-      "stdDev": 7.9
+      "stdDev": 8.1
     },
     "VIE→BGY": {
       "origin": "VIE",
@@ -223697,32 +223697,8 @@
       "allTimeLow": 30,
       "allTimeLowDate": "2026-09-16",
       "allTimeHigh": 66,
-      "scansCount": 1314,
+      "scansCount": 1317,
       "history": [
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 43,
-          "date": "2027-01-11",
-          "returnDate": "2027-01-18",
-          "airline": "Ryanair",
-          "tripDays": 7
-        },
-        {
-          "ts": "2026-12-14T01:47:47.989Z",
-          "price": 30,
-          "date": "2027-01-25",
-          "returnDate": "2027-02-01",
-          "airline": "Ryanair",
-          "tripDays": 7
-        },
-        {
-          "ts": "2026-12-14T01:47:47.989Z",
-          "price": 32,
-          "date": "2027-02-19",
-          "returnDate": "2027-02-28",
-          "airline": "Ryanair",
-          "tripDays": 9
-        },
         {
           "ts": "2026-12-14T01:47:47.989Z",
           "price": 43,
@@ -224498,6 +224474,30 @@
           "returnDate": "2027-01-25",
           "airline": "Ryanair",
           "tripDays": 3
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 30,
+          "date": "2027-02-06",
+          "returnDate": "2027-02-14",
+          "airline": "Ryanair",
+          "tripDays": 8
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 32,
+          "date": "2027-02-24",
+          "returnDate": "2027-02-28",
+          "airline": "Ryanair",
+          "tripDays": 4
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 41,
+          "date": "2027-01-22",
+          "returnDate": "2027-01-25",
+          "airline": "Ryanair",
+          "tripDays": 3
         }
       ],
       "avgPrice": 40,
@@ -224511,16 +224511,8 @@
       "allTimeLow": 29,
       "allTimeLowDate": "2026-12-11",
       "allTimeHigh": 38,
-      "scansCount": 1306,
+      "scansCount": 1309,
       "history": [
-        {
-          "ts": "2026-11-27T17:30:01.486Z",
-          "price": 30,
-          "date": "2027-01-22",
-          "returnDate": "2027-01-29",
-          "airline": "Ryanair",
-          "tripDays": 7
-        },
         {
           "ts": "2026-11-27T17:30:01.486Z",
           "price": 31,
@@ -225312,6 +225304,14 @@
           "returnDate": "2027-01-22",
           "airline": "Ryanair",
           "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 30,
+          "date": "2027-01-15",
+          "returnDate": "2027-01-22",
+          "airline": "Ryanair",
+          "tripDays": 7
         }
       ],
       "avgPrice": 31,
@@ -225325,32 +225325,8 @@
       "allTimeLow": 30,
       "allTimeLowDate": "2026-10-14",
       "allTimeHigh": 90,
-      "scansCount": 1307,
+      "scansCount": 1310,
       "history": [
-        {
-          "ts": "2026-12-12T21:50:01.651Z",
-          "price": 57,
-          "date": "2027-02-26",
-          "returnDate": "2027-03-12",
-          "airline": "Ryanair",
-          "tripDays": 14
-        },
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 35,
-          "date": "2026-12-20",
-          "returnDate": "2027-01-01",
-          "airline": "Ryanair",
-          "tripDays": 12
-        },
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 49,
-          "date": "2027-01-24",
-          "returnDate": "2027-03-12",
-          "airline": "Ryanair",
-          "tripDays": 47
-        },
         {
           "ts": "2026-12-13T09:35:15.562Z",
           "price": 57,
@@ -226126,11 +226102,35 @@
           "returnDate": "2027-03-05",
           "airline": "Ryanair",
           "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 44,
+          "date": "2027-01-15",
+          "returnDate": "2027-01-17",
+          "airline": "Ryanair",
+          "tripDays": 2
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 48,
+          "date": "2027-01-24",
+          "returnDate": "2027-02-12",
+          "airline": "Ryanair",
+          "tripDays": 19
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 54,
+          "date": "2027-02-26",
+          "returnDate": "2027-03-05",
+          "airline": "Ryanair",
+          "tripDays": 7
         }
       ],
       "avgPrice": 51,
       "medianPrice": 49,
-      "stdDev": 6.9
+      "stdDev": 6.8
     },
     "PRG→BGY": {
       "origin": "PRG",
@@ -226139,24 +226139,8 @@
       "allTimeLow": 29,
       "allTimeLowDate": "2026-09-30",
       "allTimeHigh": 52,
-      "scansCount": 1312,
+      "scansCount": 1315,
       "history": [
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 29,
-          "date": "2027-01-20",
-          "returnDate": "2027-01-27",
-          "airline": "Ryanair",
-          "tripDays": 7
-        },
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 34,
-          "date": "2027-02-18",
-          "returnDate": "2027-02-24",
-          "airline": "Ryanair",
-          "tripDays": 6
-        },
         {
           "ts": "2026-12-13T09:35:15.562Z",
           "price": 37,
@@ -226940,6 +226924,22 @@
           "returnDate": "2027-02-27",
           "airline": "Ryanair",
           "tripDays": 4
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 29,
+          "date": "2027-02-03",
+          "returnDate": "2027-02-09",
+          "airline": "Ryanair",
+          "tripDays": 6
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 37,
+          "date": "2026-12-31",
+          "returnDate": "2027-01-08",
+          "airline": "Ryanair",
+          "tripDays": 8
         }
       ],
       "avgPrice": 33,
@@ -226953,32 +226953,8 @@
       "allTimeLow": 29,
       "allTimeLowDate": "2026-09-30",
       "allTimeHigh": 60,
-      "scansCount": 1302,
+      "scansCount": 1305,
       "history": [
-        {
-          "ts": "2026-12-12T21:50:01.651Z",
-          "price": 36,
-          "date": "2027-01-20",
-          "returnDate": "2027-02-02",
-          "airline": "Ryanair",
-          "tripDays": 13
-        },
-        {
-          "ts": "2026-12-12T21:50:01.651Z",
-          "price": 39,
-          "date": "2027-01-01",
-          "returnDate": "2027-01-13",
-          "airline": "Ryanair",
-          "tripDays": 12
-        },
-        {
-          "ts": "2026-12-12T21:50:01.651Z",
-          "price": 45,
-          "date": "2027-02-10",
-          "returnDate": "2027-02-17",
-          "airline": "Ryanair",
-          "tripDays": 7
-        },
         {
           "ts": "2026-12-13T09:35:15.562Z",
           "price": 33,
@@ -227754,6 +227730,30 @@
           "returnDate": "2027-03-03",
           "airline": "Ryanair",
           "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 35,
+          "date": "2027-01-14",
+          "returnDate": "2027-01-20",
+          "airline": "Ryanair",
+          "tripDays": 6
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 38,
+          "date": "2027-01-23",
+          "returnDate": "2027-01-27",
+          "airline": "Ryanair",
+          "tripDays": 4
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 46,
+          "date": "2027-02-24",
+          "returnDate": "2027-03-03",
+          "airline": "Ryanair",
+          "tripDays": 7
         }
       ],
       "avgPrice": 39,
@@ -227767,33 +227767,9 @@
       "allTimeLow": 29,
       "allTimeLowDate": "2026-11-23",
       "allTimeHigh": 190,
-      "scansCount": 1310,
+      "scansCount": 1313,
       "history": [
         {
-          "ts": "2026-12-10T05:42:20.074Z",
-          "price": 36,
-          "date": "2027-02-13",
-          "returnDate": "2027-02-27",
-          "airline": "Ryanair",
-          "tripDays": 14
-        },
-        {
-          "ts": "2026-12-10T22:12:06.772Z",
-          "price": 32,
-          "date": "2026-12-19",
-          "returnDate": "2027-02-27",
-          "airline": "Ryanair",
-          "tripDays": 70
-        },
-        {
-          "ts": "2026-12-10T22:12:06.772Z",
-          "price": 36,
-          "date": "2027-02-13",
-          "returnDate": "2027-02-27",
-          "airline": "Ryanair",
-          "tripDays": 14
-        },
-        {
           "ts": "2026-12-11T11:39:58.506Z",
           "price": 32,
           "date": "2026-12-19",
@@ -228563,6 +228539,30 @@
         },
         {
           "ts": "2026-12-23T05:09:34.854Z",
+          "price": 54,
+          "date": "2027-03-08",
+          "returnDate": "2027-03-15",
+          "airline": "Ryanair",
+          "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 32,
+          "date": "2027-02-01",
+          "returnDate": "2027-02-27",
+          "airline": "Ryanair",
+          "tripDays": 26
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 41,
+          "date": "2026-12-24",
+          "returnDate": "2027-02-01",
+          "airline": "Ryanair",
+          "tripDays": 39
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
           "price": 54,
           "date": "2027-03-08",
           "returnDate": "2027-03-15",
@@ -228572,7 +228572,7 @@
       ],
       "avgPrice": 40,
       "medianPrice": 35,
-      "stdDev": 9.3
+      "stdDev": 9.4
     },
     "BTS→CIA": {
       "origin": "BTS",
@@ -228581,32 +228581,8 @@
       "allTimeLow": 30,
       "allTimeLowDate": "2026-10-12",
       "allTimeHigh": 51,
-      "scansCount": 1307,
+      "scansCount": 1310,
       "history": [
-        {
-          "ts": "2026-12-08T15:21:58.590Z",
-          "price": 32,
-          "date": "2026-12-16",
-          "returnDate": "2027-01-12",
-          "airline": "Ryanair",
-          "tripDays": 27
-        },
-        {
-          "ts": "2026-12-08T15:21:58.590Z",
-          "price": 37,
-          "date": "2027-02-10",
-          "returnDate": "2027-02-11",
-          "airline": "Ryanair",
-          "tripDays": 1
-        },
-        {
-          "ts": "2026-12-09T01:53:48.312Z",
-          "price": 30,
-          "date": "2027-01-12",
-          "returnDate": "2027-01-19",
-          "airline": "Ryanair",
-          "tripDays": 7
-        },
         {
           "ts": "2026-12-09T01:53:48.312Z",
           "price": 33,
@@ -229382,11 +229358,35 @@
           "returnDate": "2027-02-25",
           "airline": "Ryanair",
           "tripDays": 2
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 30,
+          "date": "2027-01-20",
+          "returnDate": "2027-01-27",
+          "airline": "Ryanair",
+          "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 31,
+          "date": "2027-01-23",
+          "returnDate": "2027-01-27",
+          "airline": "Ryanair",
+          "tripDays": 4
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 48,
+          "date": "2027-02-23",
+          "returnDate": "2027-02-25",
+          "airline": "Ryanair",
+          "tripDays": 2
         }
       ],
       "avgPrice": 36,
       "medianPrice": 33,
-      "stdDev": 6.9
+      "stdDev": 7
     },
     "PRG→CRL": {
       "origin": "PRG",
@@ -229395,32 +229395,8 @@
       "allTimeLow": 29,
       "allTimeLowDate": "2026-09-29",
       "allTimeHigh": 73,
-      "scansCount": 1300,
+      "scansCount": 1303,
       "history": [
-        {
-          "ts": "2026-12-12T21:50:01.651Z",
-          "price": 56,
-          "date": "2027-02-22",
-          "returnDate": "2027-03-08",
-          "airline": "Ryanair",
-          "tripDays": 14
-        },
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 30,
-          "date": "2026-12-20",
-          "returnDate": "2027-01-11",
-          "airline": "Ryanair",
-          "tripDays": 22
-        },
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 51,
-          "date": "2027-02-01",
-          "returnDate": "2027-02-15",
-          "airline": "Ryanair",
-          "tripDays": 14
-        },
         {
           "ts": "2026-12-13T09:35:15.562Z",
           "price": 55,
@@ -230196,11 +230172,35 @@
           "returnDate": "2027-03-23",
           "airline": "Ryanair",
           "tripDays": 66
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 34,
+          "date": "2027-02-22",
+          "returnDate": "2027-03-23",
+          "airline": "Ryanair",
+          "tripDays": 29
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 38,
+          "date": "2027-01-23",
+          "returnDate": "2027-03-23",
+          "airline": "Ryanair",
+          "tripDays": 59
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 53,
+          "date": "2027-01-16",
+          "returnDate": "2027-03-23",
+          "airline": "Ryanair",
+          "tripDays": 66
         }
       ],
       "avgPrice": 42,
       "medianPrice": 41,
-      "stdDev": 6
+      "stdDev": 5.8
     },
     "BTS→BRI": {
       "origin": "BTS",
@@ -230209,24 +230209,8 @@
       "allTimeLow": 30,
       "allTimeLowDate": "2026-10-13",
       "allTimeHigh": 70,
-      "scansCount": 1311,
+      "scansCount": 1314,
       "history": [
-        {
-          "ts": "2026-12-12T21:50:01.651Z",
-          "price": 39,
-          "date": "2027-02-19",
-          "returnDate": "2027-02-26",
-          "airline": "Ryanair",
-          "tripDays": 7
-        },
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 34,
-          "date": "2027-01-15",
-          "returnDate": "2027-01-17",
-          "airline": "Ryanair",
-          "tripDays": 2
-        },
         {
           "ts": "2026-12-13T09:35:15.562Z",
           "price": 38,
@@ -231010,6 +230994,22 @@
           "returnDate": "2027-03-19",
           "airline": "Ryanair",
           "tripDays": 14
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 39,
+          "date": "2027-01-22",
+          "returnDate": "2027-02-12",
+          "airline": "Ryanair",
+          "tripDays": 21
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 51,
+          "date": "2027-03-05",
+          "returnDate": "2027-03-19",
+          "airline": "Ryanair",
+          "tripDays": 14
         }
       ],
       "avgPrice": 41,
@@ -231023,32 +231023,8 @@
       "allTimeLow": 29,
       "allTimeLowDate": "2027-01-16",
       "allTimeHigh": 53,
-      "scansCount": 1298,
+      "scansCount": 1301,
       "history": [
-        {
-          "ts": "2026-12-08T15:21:58.590Z",
-          "price": 39,
-          "date": "2027-01-03",
-          "returnDate": "2027-01-21",
-          "airline": "Ryanair",
-          "tripDays": 18
-        },
-        {
-          "ts": "2026-12-08T15:21:58.590Z",
-          "price": 41,
-          "date": "2027-02-20",
-          "returnDate": "2027-02-28",
-          "airline": "Ryanair",
-          "tripDays": 8
-        },
-        {
-          "ts": "2026-12-09T01:53:48.312Z",
-          "price": 34,
-          "date": "2027-01-16",
-          "returnDate": "2027-02-06",
-          "airline": "Ryanair",
-          "tripDays": 21
-        },
         {
           "ts": "2026-12-09T01:53:48.312Z",
           "price": 39,
@@ -231824,11 +231800,35 @@
           "returnDate": "2027-02-27",
           "airline": "Ryanair",
           "tripDays": 6
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 29,
+          "date": "2027-01-30",
+          "returnDate": "2027-02-06",
+          "airline": "Ryanair",
+          "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 34,
+          "date": "2027-01-03",
+          "returnDate": "2027-02-06",
+          "airline": "Ryanair",
+          "tripDays": 34
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 36,
+          "date": "2027-02-21",
+          "returnDate": "2027-02-27",
+          "airline": "Ryanair",
+          "tripDays": 6
         }
       ],
       "avgPrice": 32,
       "medianPrice": 32,
-      "stdDev": 3.3
+      "stdDev": 3.1
     },
     "PRG→BLQ": {
       "origin": "PRG",
@@ -232651,32 +232651,8 @@
       "allTimeLow": 29,
       "allTimeLowDate": "2026-11-09",
       "allTimeHigh": 76,
-      "scansCount": 1312,
+      "scansCount": 1315,
       "history": [
-        {
-          "ts": "2026-12-14T01:47:47.989Z",
-          "price": 41,
-          "date": "2027-01-11",
-          "returnDate": "2027-01-16",
-          "airline": "Ryanair",
-          "tripDays": 5
-        },
-        {
-          "ts": "2026-12-14T01:47:47.989Z",
-          "price": 51,
-          "date": "2027-01-25",
-          "returnDate": "2027-02-08",
-          "airline": "Ryanair",
-          "tripDays": 14
-        },
-        {
-          "ts": "2026-12-14T01:47:47.989Z",
-          "price": 70,
-          "date": "2027-02-22",
-          "returnDate": "2027-03-08",
-          "airline": "Ryanair",
-          "tripDays": 14
-        },
         {
           "ts": "2026-12-14T17:09:06.879Z",
           "price": 44,
@@ -233452,11 +233428,35 @@
           "returnDate": "2027-03-01",
           "airline": "Ryanair",
           "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 42,
+          "date": "2027-01-04",
+          "returnDate": "2027-01-16",
+          "airline": "Ryanair",
+          "tripDays": 12
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 62,
+          "date": "2027-02-22",
+          "returnDate": "2027-03-01",
+          "airline": "Ryanair",
+          "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 64,
+          "date": "2027-01-25",
+          "returnDate": "2027-02-15",
+          "airline": "Ryanair",
+          "tripDays": 21
         }
       ],
       "avgPrice": 55,
-      "medianPrice": 52,
-      "stdDev": 10.5
+      "medianPrice": 53,
+      "stdDev": 10.4
     },
     "BTS→DUB": {
       "origin": "BTS",
@@ -233465,32 +233465,8 @@
       "allTimeLow": 32,
       "allTimeLowDate": "2026-12-12",
       "allTimeHigh": 82,
-      "scansCount": 1303,
+      "scansCount": 1306,
       "history": [
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 44,
-          "date": "2027-01-31",
-          "returnDate": "2027-02-21",
-          "airline": "Ryanair",
-          "tripDays": 21
-        },
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 50,
-          "date": "2027-02-11",
-          "returnDate": "2027-02-21",
-          "airline": "Ryanair",
-          "tripDays": 10
-        },
-        {
-          "ts": "2026-12-14T01:47:47.989Z",
-          "price": 32,
-          "date": "2026-12-22",
-          "returnDate": "2027-02-21",
-          "airline": "Ryanair",
-          "tripDays": 61
-        },
         {
           "ts": "2026-12-14T01:47:47.989Z",
           "price": 45,
@@ -234266,11 +234242,35 @@
           "returnDate": "2027-02-21",
           "airline": "Ryanair",
           "tripDays": 54
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 35,
+          "date": "2027-01-25",
+          "returnDate": "2027-01-31",
+          "airline": "Ryanair",
+          "tripDays": 6
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 54,
+          "date": "2027-02-26",
+          "returnDate": "2027-02-27",
+          "airline": "Ryanair",
+          "tripDays": 1
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 67,
+          "date": "2027-01-22",
+          "returnDate": "2027-01-31",
+          "airline": "Ryanair",
+          "tripDays": 9
         }
       ],
-      "avgPrice": 43,
+      "avgPrice": 44,
       "medianPrice": 38,
-      "stdDev": 10
+      "stdDev": 10.3
     },
     "PRG→BVA": {
       "origin": "PRG",
@@ -235093,24 +235093,8 @@
       "allTimeLow": 32,
       "allTimeLowDate": "2026-12-21",
       "allTimeHigh": 122,
-      "scansCount": 937,
+      "scansCount": 939,
       "history": [
-        {
-          "ts": "2026-12-05T14:08:58.175Z",
-          "price": 48,
-          "date": "2026-12-14",
-          "returnDate": "2027-01-25",
-          "airline": "Ryanair",
-          "tripDays": 42
-        },
-        {
-          "ts": "2026-12-05T14:08:58.175Z",
-          "price": 67,
-          "date": "2027-01-18",
-          "returnDate": "2027-01-25",
-          "airline": "Ryanair",
-          "tripDays": 7
-        },
         {
           "ts": "2026-12-05T22:17:59.411Z",
           "price": 46,
@@ -235894,11 +235878,27 @@
           "returnDate": "2027-01-30",
           "airline": "Ryanair",
           "tripDays": 5
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 80,
+          "date": "2027-01-18",
+          "returnDate": "2027-01-25",
+          "airline": "Ryanair",
+          "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 90,
+          "date": "2027-01-25",
+          "returnDate": "2027-01-30",
+          "airline": "Ryanair",
+          "tripDays": 5
         }
       ],
-      "avgPrice": 63,
+      "avgPrice": 64,
       "medianPrice": 66,
-      "stdDev": 18.1
+      "stdDev": 18.3
     },
     "BTS→AHO": {
       "origin": "BTS",
@@ -236721,32 +236721,8 @@
       "allTimeLow": 36,
       "allTimeLowDate": "2026-11-21",
       "allTimeHigh": 111,
-      "scansCount": 1306,
+      "scansCount": 1309,
       "history": [
-        {
-          "ts": "2026-12-12T21:50:01.651Z",
-          "price": 77,
-          "date": "2027-03-09",
-          "returnDate": "2027-03-15",
-          "airline": "Ryanair",
-          "tripDays": 6
-        },
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 50,
-          "date": "2027-01-30",
-          "returnDate": "2027-01-31",
-          "airline": "Ryanair",
-          "tripDays": 1
-        },
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 73,
-          "date": "2026-12-14",
-          "returnDate": "2026-12-22",
-          "airline": "Ryanair",
-          "tripDays": 8
-        },
         {
           "ts": "2026-12-13T09:35:15.562Z",
           "price": 77,
@@ -237522,11 +237498,35 @@
           "returnDate": "2027-03-22",
           "airline": "Ryanair",
           "tripDays": 6
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 56,
+          "date": "2027-01-09",
+          "returnDate": "2027-01-10",
+          "airline": "Ryanair",
+          "tripDays": 1
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 62,
+          "date": "2027-01-23",
+          "returnDate": "2027-01-24",
+          "airline": "Ryanair",
+          "tripDays": 1
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 77,
+          "date": "2027-03-16",
+          "returnDate": "2027-03-22",
+          "airline": "Ryanair",
+          "tripDays": 6
         }
       ],
       "avgPrice": 64,
       "medianPrice": 61,
-      "stdDev": 9.2
+      "stdDev": 9.1
     },
     "VIE→BVA": {
       "origin": "VIE",
@@ -237535,32 +237535,8 @@
       "allTimeLow": 40,
       "allTimeLowDate": "2026-11-29",
       "allTimeHigh": 89,
-      "scansCount": 1301,
+      "scansCount": 1304,
       "history": [
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 51,
-          "date": "2027-02-06",
-          "returnDate": "2027-03-14",
-          "airline": "Ryanair",
-          "tripDays": 36
-        },
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 53,
-          "date": "2027-02-28",
-          "returnDate": "2027-03-14",
-          "airline": "Ryanair",
-          "tripDays": 14
-        },
-        {
-          "ts": "2026-12-14T01:47:47.989Z",
-          "price": 46,
-          "date": "2026-12-17",
-          "returnDate": "2027-01-04",
-          "airline": "Ryanair",
-          "tripDays": 18
-        },
         {
           "ts": "2026-12-14T01:47:47.989Z",
           "price": 51,
@@ -238336,10 +238312,34 @@
           "returnDate": "2027-01-22",
           "airline": "Ryanair",
           "tripDays": 12
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 45,
+          "date": "2027-02-06",
+          "returnDate": "2027-03-14",
+          "airline": "Ryanair",
+          "tripDays": 36
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 54,
+          "date": "2027-02-28",
+          "returnDate": "2027-03-14",
+          "airline": "Ryanair",
+          "tripDays": 14
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 66,
+          "date": "2027-01-10",
+          "returnDate": "2027-01-22",
+          "airline": "Ryanair",
+          "tripDays": 12
         }
       ],
       "avgPrice": 60,
-      "medianPrice": 54,
+      "medianPrice": 55,
       "stdDev": 13.8
     },
     "BTS→DLM": {
@@ -242419,32 +242419,8 @@
       "allTimeLow": 33,
       "allTimeLowDate": "2026-12-07",
       "allTimeHigh": 125,
-      "scansCount": 1304,
+      "scansCount": 1307,
       "history": [
-        {
-          "ts": "2026-12-12T21:50:01.651Z",
-          "price": 48,
-          "date": "2027-01-11",
-          "returnDate": "2027-01-22",
-          "airline": "Ryanair",
-          "tripDays": 11
-        },
-        {
-          "ts": "2026-12-12T21:50:01.651Z",
-          "price": 71,
-          "date": "2027-03-12",
-          "returnDate": "2027-03-20",
-          "airline": "Ryanair",
-          "tripDays": 8
-        },
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 45,
-          "date": "2027-01-07",
-          "returnDate": "2027-01-22",
-          "airline": "Ryanair",
-          "tripDays": 15
-        },
         {
           "ts": "2026-12-13T09:35:15.562Z",
           "price": 53,
@@ -243220,11 +243196,35 @@
           "returnDate": "2027-03-19",
           "airline": "Ryanair",
           "tripDays": 4
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 59,
+          "date": "2027-01-11",
+          "returnDate": "2027-02-11",
+          "airline": "Ryanair",
+          "tripDays": 31
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 72,
+          "date": "2027-02-15",
+          "returnDate": "2027-02-18",
+          "airline": "Ryanair",
+          "tripDays": 3
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 94,
+          "date": "2027-03-15",
+          "returnDate": "2027-03-19",
+          "airline": "Ryanair",
+          "tripDays": 4
         }
       ],
-      "avgPrice": 59,
-      "medianPrice": 55,
-      "stdDev": 13.4
+      "avgPrice": 60,
+      "medianPrice": 56,
+      "stdDev": 13.7
     },
     "VIE/BTS→DUB": {
       "origin": "VIE/BTS",
@@ -248117,32 +248117,8 @@
       "allTimeLow": 53,
       "allTimeLowDate": "2026-12-07",
       "allTimeHigh": 180,
-      "scansCount": 1313,
+      "scansCount": 1316,
       "history": [
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 119,
-          "date": "2027-02-22",
-          "returnDate": "2027-02-25",
-          "airline": "Ryanair",
-          "tripDays": 3
-        },
-        {
-          "ts": "2026-12-14T01:47:47.989Z",
-          "price": 91,
-          "date": "2027-01-11",
-          "returnDate": "2027-02-15",
-          "airline": "Ryanair",
-          "tripDays": 35
-        },
-        {
-          "ts": "2026-12-14T01:47:47.989Z",
-          "price": 100,
-          "date": "2027-01-14",
-          "returnDate": "2027-02-15",
-          "airline": "Ryanair",
-          "tripDays": 32
-        },
         {
           "ts": "2026-12-14T01:47:47.989Z",
           "price": 119,
@@ -248918,11 +248894,35 @@
           "returnDate": "2027-03-04",
           "airline": "Ryanair",
           "tripDays": 10
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 88,
+          "date": "2027-01-18",
+          "returnDate": "2027-02-18",
+          "airline": "Ryanair",
+          "tripDays": 31
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 93,
+          "date": "2027-02-01",
+          "returnDate": "2027-02-18",
+          "airline": "Ryanair",
+          "tripDays": 17
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 127,
+          "date": "2027-02-22",
+          "returnDate": "2027-03-04",
+          "airline": "Ryanair",
+          "tripDays": 10
         }
       ],
       "avgPrice": 101,
       "medianPrice": 94,
-      "stdDev": 17.3
+      "stdDev": 17.5
     },
     "VIE/BTS→NAP": {
       "origin": "VIE/BTS",
@@ -254629,32 +254629,8 @@
       "allTimeLow": 125,
       "allTimeLowDate": "2026-12-20",
       "allTimeHigh": 244,
-      "scansCount": 1309,
+      "scansCount": 1312,
       "history": [
-        {
-          "ts": "2026-12-06T13:06:00.079Z",
-          "price": 151,
-          "date": "2027-02-02",
-          "returnDate": "2027-02-09",
-          "airline": "Ryanair",
-          "tripDays": 7
-        },
-        {
-          "ts": "2026-12-06T21:16:07.944Z",
-          "price": 131,
-          "date": "2026-12-21",
-          "returnDate": "2027-01-05",
-          "airline": "Ryanair",
-          "tripDays": 15
-        },
-        {
-          "ts": "2026-12-06T21:16:07.944Z",
-          "price": 151,
-          "date": "2027-02-01",
-          "returnDate": "2027-02-09",
-          "airline": "Ryanair",
-          "tripDays": 8
-        },
         {
           "ts": "2026-12-07T03:09:18.768Z",
           "price": 131,
@@ -255430,11 +255406,35 @@
           "returnDate": "2027-03-12",
           "airline": "Ryanair",
           "tripDays": 12
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 133,
+          "date": "2027-02-01",
+          "returnDate": "2027-02-08",
+          "airline": "Ryanair",
+          "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 161,
+          "date": "2026-12-24",
+          "returnDate": "2027-01-15",
+          "airline": "Ryanair",
+          "tripDays": 22
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 162,
+          "date": "2027-02-28",
+          "returnDate": "2027-03-12",
+          "airline": "Ryanair",
+          "tripDays": 12
         }
       ],
-      "avgPrice": 139,
+      "avgPrice": 140,
       "medianPrice": 135,
-      "stdDev": 8.9
+      "stdDev": 9.3
     },
     "KTW→MAN": {
       "origin": "KTW",
@@ -255443,32 +255443,8 @@
       "allTimeLow": 140,
       "allTimeLowDate": "2026-09-29",
       "allTimeHigh": 303,
-      "scansCount": 1311,
+      "scansCount": 1314,
       "history": [
-        {
-          "ts": "2026-12-11T11:39:58.506Z",
-          "price": 147,
-          "date": "2026-12-22",
-          "returnDate": "2027-01-05",
-          "airline": "Ryanair",
-          "tripDays": 14
-        },
-        {
-          "ts": "2026-12-11T11:39:58.506Z",
-          "price": 171,
-          "date": "2027-02-09",
-          "returnDate": "2027-02-28",
-          "airline": "Ryanair",
-          "tripDays": 19
-        },
-        {
-          "ts": "2026-12-12T05:25:21.849Z",
-          "price": 158,
-          "date": "2026-12-22",
-          "returnDate": "2027-02-08",
-          "airline": "Ryanair",
-          "tripDays": 48
-        },
         {
           "ts": "2026-12-12T05:25:21.849Z",
           "price": 171,
@@ -256244,10 +256220,34 @@
           "returnDate": "2027-02-28",
           "airline": "Ryanair",
           "tripDays": 2
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 151,
+          "date": "2027-01-29",
+          "returnDate": "2027-02-28",
+          "airline": "Ryanair",
+          "tripDays": 30
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 173,
+          "date": "2027-02-26",
+          "returnDate": "2027-02-28",
+          "airline": "Ryanair",
+          "tripDays": 2
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 195,
+          "date": "2027-01-22",
+          "returnDate": "2027-02-28",
+          "airline": "Ryanair",
+          "tripDays": 37
         }
       ],
       "avgPrice": 173,
-      "medianPrice": 158,
+      "medianPrice": 160,
       "stdDev": 24.3
     },
     "VIE→PRG": {
@@ -259513,32 +259513,8 @@
       "allTimeLow": 173,
       "allTimeLowDate": "2026-12-23",
       "allTimeHigh": 448,
-      "scansCount": 1310,
+      "scansCount": 1313,
       "history": [
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 254,
-          "date": "2027-02-05",
-          "returnDate": "2027-02-21",
-          "airline": "Ryanair",
-          "tripDays": 16
-        },
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 281,
-          "date": "2027-02-15",
-          "returnDate": "2027-02-21",
-          "airline": "Ryanair",
-          "tripDays": 6
-        },
-        {
-          "ts": "2026-12-14T01:47:47.989Z",
-          "price": 192,
-          "date": "2026-12-23",
-          "returnDate": "2027-01-01",
-          "airline": "Ryanair",
-          "tripDays": 9
-        },
         {
           "ts": "2026-12-14T01:47:47.989Z",
           "price": 241,
@@ -260314,11 +260290,35 @@
           "returnDate": "2027-03-01",
           "airline": "Ryanair",
           "tripDays": 3
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 280,
+          "date": "2027-02-05",
+          "returnDate": "2027-02-15",
+          "airline": "Ryanair",
+          "tripDays": 10
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 346,
+          "date": "2027-01-22",
+          "returnDate": "2027-02-15",
+          "airline": "Ryanair",
+          "tripDays": 24
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 398,
+          "date": "2027-03-22",
+          "returnDate": "2027-03-29",
+          "airline": "Ryanair",
+          "tripDays": 7
         }
       ],
-      "avgPrice": 271,
-      "medianPrice": 259,
-      "stdDev": 59.1
+      "avgPrice": 274,
+      "medianPrice": 262,
+      "stdDev": 60.3
     },
     "PRG→CAI": {
       "origin": "PRG",
@@ -288219,32 +288219,8 @@
       "allTimeLow": 151,
       "allTimeLowDate": "2026-12-12",
       "allTimeHigh": 249,
-      "scansCount": 435,
+      "scansCount": 438,
       "history": [
-        {
-          "ts": "2026-12-12T21:50:01.651Z",
-          "price": 182,
-          "date": "2027-01-11",
-          "returnDate": "2027-01-18",
-          "airline": "Ryanair",
-          "tripDays": 7
-        },
-        {
-          "ts": "2026-12-12T21:50:01.651Z",
-          "price": 192,
-          "date": "2027-02-27",
-          "returnDate": "2027-03-05",
-          "airline": "Ryanair",
-          "tripDays": 6
-        },
-        {
-          "ts": "2026-12-13T09:35:15.562Z",
-          "price": 182,
-          "date": "2027-01-11",
-          "returnDate": "2027-01-18",
-          "airline": "Ryanair",
-          "tripDays": 7
-        },
         {
           "ts": "2026-12-13T09:35:15.562Z",
           "price": 192,
@@ -289020,11 +288996,35 @@
           "returnDate": "2027-03-20",
           "airline": "Ryanair",
           "tripDays": 21
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 172,
+          "date": "2027-01-09",
+          "returnDate": "2027-01-11",
+          "airline": "Ryanair",
+          "tripDays": 2
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 225,
+          "date": "2027-02-27",
+          "returnDate": "2027-03-22",
+          "airline": "Ryanair",
+          "tripDays": 23
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 234,
+          "date": "2027-02-06",
+          "returnDate": "2027-02-08",
+          "airline": "Ryanair",
+          "tripDays": 2
         }
       ],
-      "avgPrice": 201,
-      "medianPrice": 200,
-      "stdDev": 15.3
+      "avgPrice": 202,
+      "medianPrice": 201,
+      "stdDev": 15.8
     },
     "PRG/VIE→WAW": {
       "origin": "PRG/VIE",
@@ -305523,32 +305523,8 @@
       "allTimeLow": 29,
       "allTimeLowDate": "2026-11-06",
       "allTimeHigh": 60,
-      "scansCount": 422,
+      "scansCount": 425,
       "history": [
-        {
-          "ts": "2026-12-11T11:39:58.506Z",
-          "price": 32,
-          "date": "2027-01-23",
-          "returnDate": "2027-02-27",
-          "airline": "Ryanair",
-          "tripDays": 35
-        },
-        {
-          "ts": "2026-12-11T11:39:58.506Z",
-          "price": 33,
-          "date": "2027-02-13",
-          "returnDate": "2027-02-27",
-          "airline": "Ryanair",
-          "tripDays": 14
-        },
-        {
-          "ts": "2026-12-11T11:39:58.506Z",
-          "price": 34,
-          "date": "2026-12-31",
-          "returnDate": "2027-01-11",
-          "airline": "Ryanair",
-          "tripDays": 11
-        },
         {
           "ts": "2026-12-12T05:25:21.849Z",
           "price": 31,
@@ -306324,11 +306300,35 @@
           "returnDate": "2027-01-23",
           "airline": "Ryanair",
           "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 29,
+          "date": "2027-01-30",
+          "returnDate": "2027-02-19",
+          "airline": "Ryanair",
+          "tripDays": 20
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 36,
+          "date": "2027-01-16",
+          "returnDate": "2027-01-23",
+          "airline": "Ryanair",
+          "tripDays": 7
+        },
+        {
+          "ts": "2026-12-23T12:11:01.540Z",
+          "price": 39,
+          "date": "2027-02-26",
+          "returnDate": "2027-03-05",
+          "airline": "Ryanair",
+          "tripDays": 7
         }
       ],
       "avgPrice": 32,
-      "medianPrice": 32,
-      "stdDev": 2
+      "medianPrice": 31,
+      "stdDev": 2.2
     },
     "PRG/VIE→NCE": {
       "origin": "PRG/VIE",
@@ -310497,6 +310497,6 @@
       "stdDev": 0
     }
   },
-  "lastScan": "2026-12-23T05:09:34.930Z",
-  "totalScans": 462
+  "lastScan": "2026-12-23T12:11:01.545Z",
+  "totalScans": 463
 }
